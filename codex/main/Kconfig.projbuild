@@ -1,0 +1,10 @@
+menu "LSM6DSR Sensor Hub Example"
+
+config LSM6DSR_STREAM_HZ
+    int "Output frequency in Hz"
+    range 1 200
+    default 25
+    help
+        Streaming rate for the console output. The IMU and sensor hub run at 104 Hz.
+
+endmenu

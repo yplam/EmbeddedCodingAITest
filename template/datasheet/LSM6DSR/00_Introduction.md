@@ -1,0 +1,4 @@
+![Image](datasheet/LSM6DSR_artifacts/image_000000_a52b52b04c9f292b3d88e4403ddc6e8ac92784c996a640b764e282e5fc89a91d.png)
+
+![Image](datasheet/LSM6DSR_artifacts/image_000001_1ff7d4ce46ecac2b0b194a72fc729f089f4f584eea92bcb9edc15d04e0e7401a.png)
+
